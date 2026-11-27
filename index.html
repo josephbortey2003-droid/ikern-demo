@@ -37,7 +37,7 @@ header.top nav a { text-decoration: none; } header.top nav a:hover { color: var(
 .hero .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: 50px; align-items: center; }
 .mark { width: 100%; max-width: 420px; }
 .mark path { fill: none; stroke-width: 20; stroke-linecap: butt; stroke-linejoin: miter; }
-.hero h1 { margin: 0; font: 400 clamp(46px, 6.4vw, 86px)/1 var(--serif); letter-spacing: -.01em; }
+.hero h1 { margin: 16px 0 0; font: 400 clamp(46px, 6.4vw, 86px)/1 var(--serif); letter-spacing: -.01em; }
 .hero h1 em { font-style: italic; color: var(--green); }
 .hero p { font-size: 19px; color: #34383e; max-width: 33em; margin: 22px 0 30px; }
 .hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
@@ -134,9 +134,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
     <path id="a1" d="M40 270 L40 180 L150 70 L190 70" stroke="#0c5430"/>
     <path id="a2" d="M80 270 L80 200 L170 110 L210 110" stroke="#e42424"/>
     <path id="a3" d="M120 270 L120 220 L190 150 L230 150" stroke="#842418"/>
-    <path id="h1" d="M176 54 L196 70 L176 86" stroke="#0c5430" stroke-width="14"/>
-    <path id="h2" d="M196 94 L216 110 L196 126" stroke="#e42424" stroke-width="14"/>
-    <path id="h3" d="M216 134 L236 150 L216 166" stroke="#842418" stroke-width="14"/>
+    <polygon id="h1" class="head" points="186,46 222,70 186,94" fill="#0c5430"/>
+    <polygon id="h2" class="head" points="206,86 242,110 206,134" fill="#e42424"/>
+    <polygon id="h3" class="head" points="226,126 262,150 226,174" fill="#842418"/>
   </svg>
   <div>
     <div class="kick">Tax · Audit · Accounting · Advisory</div>
