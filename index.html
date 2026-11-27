@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>IKERN | Tax, Audit &amp; Accounting Advisory · Accra</title>
+<meta name="description" content="IKERN provides tax compliance and advisory, audit and assurance, technical accounting, payroll, global mobility and company secretarial services to local and international clients in Ghana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,600;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* IKERN — brand from THEIR logo: black high-contrast serif wordmark + three rising arrows (green #0c5430, red #e42424,
+   maroon #842418) forming the K = growth. Their stated identity: Approachable · Consistent · Result-oriented.
+   Structure is tool-first (new for us): arrows draw up into the K, then a 6-question Ghana compliance health check
+   that scores the visitor and maps every gap to an IKERN service; values as the three arrows; sector ticker; email form.
+   Libre Bodoni + Instrument Sans. */
+:root { --ink: #0b0d10; --paper: #fbfaf7; --mute: #5b6068; --line: #e3e0d8; --green: #0c5430; --green-l: #e4f0e8;
+  --red: #d61f2a; --maroon: #842418; --serif: "Libre Bodoni", Didot, Georgia, serif; --sans: "Instrument Sans", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17.5px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { width: min(1180px, 100% - 44px); margin-inline: auto; }
+.kick { font: 600 12.5px/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--green); }
+
+header.top { border-bottom: 1px solid var(--line); background: rgba(251,250,247,.92); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 20; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+header.top img { height: 34px; display: block; }
+header.top nav { display: flex; gap: 26px; font-size: 15.5px; }
+header.top nav a { text-decoration: none; } header.top nav a:hover { color: var(--green); }
+.pill { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; background: var(--ink); color: #fff; text-decoration: none; font: 600 15px/1 var(--sans); border: 0; cursor: pointer; }
+.pill.green { background: var(--green); } .pill.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+.pill:hover { filter: brightness(1.15); }
+
+/* HERO: the arrows rise into the K */
+.hero { padding: 72px 0 40px; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: 50px; align-items: center; }
+.mark { width: 100%; max-width: 420px; }
+.mark path { fill: none; stroke-width: 20; stroke-linecap: butt; stroke-linejoin: miter; }
+.hero h1 { margin: 0; font: 400 clamp(46px, 6.4vw, 86px)/1 var(--serif); letter-spacing: -.01em; }
+.hero h1 em { font-style: italic; color: var(--green); }
+.hero p { font-size: 19px; color: #34383e; max-width: 33em; margin: 22px 0 30px; }
+.hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.facts { display: flex; gap: 34px; margin-top: 38px; flex-wrap: wrap; }
+.facts div b { display: block; font: 600 34px/1 var(--serif); }
+.facts div span { font-size: 14px; color: var(--mute); }
+
+/* sector ticker */
+.ticker { border-block: 1px solid var(--line); background: #fff; overflow: hidden; white-space: nowrap; }
+.ticker .row { display: inline-flex; gap: 46px; padding: 16px 0; animation: tick 38s linear infinite; font: 400 21px/1 var(--serif); }
+.ticker .row span::after { content: "▲"; font-size: 11px; color: var(--red); margin-left: 46px; vertical-align: middle; }
+@keyframes tick { to { transform: translateX(-50%); } }
+
+/* HEALTH CHECK */
+.check { padding: 90px 0; }
+.check .grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+.check h2, .values h2, .svc h2, .contact h2 { margin: 12px 0 16px; font: 400 clamp(36px, 4.4vw, 56px)/1.05 var(--serif); }
+.check .side p { color: var(--mute); }
+.meter { margin-top: 26px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.meter .bar { height: 12px; border-radius: 99px; background: #ecebe6; overflow: hidden; }
+.meter .fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--maroon), var(--red) 45%, var(--green)); border-radius: 99px; transition: width .5s; }
+.meter .score { display: flex; justify-content: space-between; margin-top: 12px; font: 600 15px var(--sans); }
+.qs { display: grid; gap: 12px; }
+.q { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; display: grid; grid-template-columns: 34px 1fr auto; gap: 14px; align-items: center; }
+.q .n { font: 600 22px/1 var(--serif); color: var(--green); }
+.q p { margin: 0; font-weight: 500; }
+.q small { display: block; color: var(--mute); font-weight: 400; font-size: 14px; }
+.yn { display: flex; gap: 6px; }
+.yn button { border: 1.5px solid var(--line); background: #fff; border-radius: 999px; padding: 8px 14px; font: 600 14px var(--sans); cursor: pointer; }
+.yn button.on.y { background: var(--green); border-color: var(--green); color: #fff; }
+.yn button.on.n { background: var(--red); border-color: var(--red); color: #fff; }
+.result { margin-top: 18px; border-radius: 18px; padding: 24px; background: var(--ink); color: #fff; display: none; }
+.result.show { display: block; }
+.result h3 { margin: 0 0 6px; font: 400 30px/1.1 var(--serif); }
+.result ul { margin: 12px 0 18px; padding-left: 18px; color: #d8dbe0; }
+
+/* VALUES as the three arrows */
+.values { background: #fff; border-block: 1px solid var(--line); padding: 90px 0; }
+.arrows { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 30px; align-items: end; }
+.arrow { color: #fff; padding: 30px 26px 34px; clip-path: polygon(0 14%, 50% 0, 100% 14%, 100% 100%, 0 100%); }
+.arrow:nth-child(1) { background: var(--green); min-height: 260px; }
+.arrow:nth-child(2) { background: var(--red); min-height: 300px; }
+.arrow:nth-child(3) { background: var(--maroon); min-height: 340px; }
+.arrow h3 { margin: 34px 0 10px; font: 400 32px/1 var(--serif); }
+.arrow p { margin: 0; color: rgba(255,255,255,.88); font-size: 16px; }
+
+/* SERVICES */
+.svc { padding: 90px 0; }
+.svc .list { margin-top: 26px; border-top: 1.5px solid var(--ink); }
+.svc .item { display: grid; grid-template-columns: 70px 1fr 1.2fr; gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.svc .item .no { font: 400 18px var(--serif); color: var(--red); }
+.svc .item h3 { margin: 0; font: 400 28px/1.15 var(--serif); }
+.svc .item p { margin: 0; color: var(--mute); font-size: 16px; }
+
+/* LEAD + CONTACT */
+.contact { background: var(--green); color: #fff; padding: 90px 0; }
+.contact .grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
+.contact .kick { color: #9fd3b0; }
+.contact p { color: #d6eadc; }
+.portrait { position: relative; max-width: 360px; }
+.portrait img { width: 100%; display: block; border-radius: 0 0 180px 180px; background: #e9e6df; }
+.portrait::before { content: ""; position: absolute; inset: auto -14px -14px auto; width: 70%; height: 70%; border: 2px solid #9fd3b0; border-radius: 0 0 140px 0; z-index: -1; }
+form.mail { display: grid; gap: 12px; margin-top: 22px; }
+form.mail input, form.mail select, form.mail textarea { font: 400 16px var(--sans); padding: 14px 16px; border-radius: 12px; border: 0; width: 100%; }
+form.mail .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+footer { background: var(--ink); color: #aeb3ba; padding: 32px 0; font-size: 14.5px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+
+@media (max-width: 860px) {
+  header.top nav { display: none; }
+  .hero { padding: 40px 0 30px; }
+  .hero .wrap, .check .grid, .contact .grid { grid-template-columns: 1fr; gap: 30px; }
+  .mark { max-width: 220px; }
+  .arrows { grid-template-columns: 1fr; }
+  .arrow { min-height: 0 !important; }
+  .svc .item { grid-template-columns: 40px 1fr; } .svc .item p { grid-column: 2; }
+  .q { grid-template-columns: 26px 1fr; } .yn { grid-column: 2; }
+  form.mail .two { grid-template-columns: 1fr; }
+  .portrait { max-width: 260px; }
+}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a href="#top"><img src="img/ikern-logo.png" alt="IKERN"></a>
+  <nav><a href="#check">Health check</a><a href="#values">Who we are</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+  <a class="pill" href="#contact">Get free advice</a>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+  <svg class="mark" viewBox="0 0 300 300" aria-label="IKERN rising arrows">
+    <path id="a1" d="M40 270 L40 180 L150 70 L190 70" stroke="#0c5430"/>
+    <path id="a2" d="M80 270 L80 200 L170 110 L210 110" stroke="#e42424"/>
+    <path id="a3" d="M120 270 L120 220 L190 150 L230 150" stroke="#842418"/>
+    <path id="h1" d="M176 54 L196 70 L176 86" stroke="#0c5430" stroke-width="14"/>
+    <path id="h2" d="M196 94 L216 110 L196 126" stroke="#e42424" stroke-width="14"/>
+    <path id="h3" d="M216 134 L236 150 L216 166" stroke="#842418" stroke-width="14"/>
+  </svg>
+  <div>
+    <div class="kick">Tax · Audit · Accounting · Advisory</div>
+    <h1>Your path to tax, financial and business <em>excellence.</em></h1>
+    <p>Focus your time and effort on running your operations and leave the accounting to us. IKERN serves local and international clients with tax, audit, technical accounting, payroll and company secretarial support.</p>
+    <div class="ctas"><a class="pill green" href="#check">Take the 2-minute compliance check →</a><a class="pill ghost" href="#services">Our services</a></div>
+    <div class="facts"><div><b>10+</b><span>years serving clients</span></div><div><b>6</b><span>service lines</span></div><div><b>Local &amp; global</b><span>clients and expatriate staff</span></div></div>
+  </div>
+</div></section>
+
+<div class="ticker"><div class="row" id="ticker"><span>Oil &amp; gas</span><span>Mining</span><span>Banking</span><span>Non-bank financial institutions</span><span>Manufacturing</span><span>FMCG</span><span>Free zone entities</span><span>Domestic airlines</span><span>NGOs &amp; not-for-profits</span></div></div>
+
+<section class="check" id="check"><div class="wrap grid">
+  <div class="side">
+    <div class="kick">Compliance health check</div>
+    <h2>How compliant is your business?</h2>
+    <p>Answer six quick questions about your Ghana tax and statutory obligations. You will see your score and exactly where IKERN can help.</p>
+    <div class="meter"><div class="bar"><div class="fill" id="fill"></div></div><div class="score"><span id="answered">0 of 6 answered</span><span id="pct">0%</span></div></div>
+  </div>
+  <div>
+    <div class="qs" id="qs"></div>
+    <div class="result" id="result"><h3 id="rtitle"></h3><div id="rtext"></div><ul id="rlist"></ul><a class="pill green" id="rmail" href="#contact">Send my results to IKERN →</a></div>
+  </div>
+</div></section>
+
+<section class="values" id="values"><div class="wrap">
+  <div class="kick">Our unique identity</div>
+  <h2>Three arrows, one direction: up.</h2>
+  <div class="arrows">
+    <div class="arrow"><h3>Approachable</h3><p>We believe in open communication. We are always a call or message away, ready to listen, answer your questions and guide you.</p></div>
+    <div class="arrow"><h3>Consistent</h3><p>Your business needs stability in financial matters. We deliver the same exceptional service, every time.</p></div>
+    <div class="arrow"><h3>Result-oriented</h3><p>We do not only provide services; we deliver outcomes that move your business forward.</p></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="kick">What we do</div>
+  <h2>Services</h2>
+  <div class="list">
+    <div class="item"><span class="no">01</span><h3>Tax compliance &amp; advisory</h3><p>Tax planning, filing and advice from strategic partners in your financial future.</p></div>
+    <div class="item"><span class="no">02</span><h3>Accounting &amp; technical accounting</h3><p>Monthly trial balances, cash books, ledgers, fixed-asset registers and statutory financial statements.</p></div>
+    <div class="item"><span class="no">03</span><h3>Audit &amp; assurance</h3><p>Statutory and non-statutory audits guided by the International Standards on Auditing and the Companies Act, 2019 (Act 992).</p></div>
+    <div class="item"><span class="no">04</span><h3>Payroll, global mobility &amp; immigration</h3><p>Accurate payroll for your staff, and support for expatriate employees and their permits.</p></div>
+    <div class="item"><span class="no">05</span><h3>Company secretarial &amp; administration</h3><p>Statutory filings, registers and corporate administration kept up to date.</p></div>
+    <div class="item"><span class="no">06</span><h3>Management consulting &amp; training</h3><p>Advice and training across all our disciplines for your finance teams.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap grid">
+  <div class="portrait"><img src="img/lead.png" alt="IKERN team"></div>
+  <div>
+    <div class="kick">Get a free advice</div>
+    <h2>Talk to IKERN</h2>
+    <p>6 Lilongwe Avenue, Accra · 0302 964 703 · info@ikernafrica.com</p>
+    <form class="mail" id="mail">
+      <div class="two"><input name="n" placeholder="Your name" required><input name="c" placeholder="Company" required></div>
+      <select name="s"><option>Tax compliance &amp; advisory</option><option>Accounting &amp; technical accounting</option><option>Audit &amp; assurance</option><option>Payroll, global mobility &amp; immigration</option><option>Company secretarial</option><option>Management consulting &amp; training</option></select>
+      <textarea name="m" rows="4" placeholder="How can we help?"></textarea>
+      <button class="pill" type="submit" style="justify-content:center;background:#fff;color:#0b0d10">Send to info@ikernafrica.com →</button>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><div>© IKERN · Tax · Audit · Accounting · Advisory</div><div>6 Lilongwe Avenue, Accra</div></div></footer>
+
+<script>
+(function () {
+  // duplicate ticker content for a seamless loop
+  const t = document.getElementById('ticker'); t.innerHTML += t.innerHTML;
+  const Q = [
+    ['Are your monthly PAYE returns filed with GRA by the 15th?', 'Payroll taxes for the previous month', 'Payroll management'],
+    ['Are SSNIT contributions paid by the 14th of each month?', 'Late payment attracts penalties', 'Payroll management'],
+    ['Are your VAT returns filed by the last working day of each month?', 'Including NHIL and GETFund levies', 'Tax compliance & advisory'],
+    ['Were your last annual accounts audited and filed with GRA on time?', 'Within four months of your year end', 'Audit & assurance'],
+    ['Is your annual return with the Office of the Registrar of Companies up to date?', 'Required under the Companies Act, 2019 (Act 992)', 'Company secretarial & administration'],
+    ['Are your books reconciled every month?', 'Bank, receivables, payables and fixed assets', 'Accounting & technical accounting']];
+  const ans = Array(Q.length).fill(null), qs = document.getElementById('qs');
+  qs.innerHTML = Q.map((q, i) => `<div class="q"><span class="n">${i + 1}</span><p>${q[0]}<small>${q[1]}</small></p><div class="yn"><button class="y" data-i="${i}" data-v="1">Yes</button><button class="n" data-i="${i}" data-v="0">No</button></div></div>`).join('');
+  qs.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const i = +b.dataset.i; ans[i] = +b.dataset.v;
+    b.parentNode.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    const done = ans.filter(a => a !== null).length, yes = ans.filter(a => a === 1).length, pct = Math.round(yes / Q.length * 100);
+    document.getElementById('answered').textContent = done + ' of 6 answered';
+    document.getElementById('pct').textContent = pct + '%';
+    document.getElementById('fill').style.width = pct + '%';
+    if (done === Q.length) {
+      const gaps = [...new Set(Q.filter((q, k) => ans[k] === 0).map(q => q[2]))];
+      document.getElementById('rtitle').textContent = gaps.length ? `You scored ${pct}%: ${gaps.length} area${gaps.length > 1 ? 's' : ''} need attention` : 'You scored 100%: well done';
+      document.getElementById('rtext').textContent = gaps.length ? 'IKERN can help you close these gaps before penalties arise:' : 'Keep it that way. IKERN can take these tasks off your hands so your team can focus on operations.';
+      document.getElementById('rlist').innerHTML = gaps.map(g => `<li>${g}</li>`).join('');
+      const body = `Hello IKERN,\n\nI took your compliance health check and scored ${pct}%.` + (gaps.length ? `\nI would like help with: ${gaps.join(', ')}.` : '') + '\n\nThank you.';
+      document.getElementById('rmail').href = 'mailto:info@ikernafrica.com?subject=' + encodeURIComponent('Compliance health check: ' + pct + '%') + '&body=' + encodeURIComponent(body);
+      document.getElementById('result').classList.add('show');
+      if (window.gsap) gsap.from('#result', { y: 20, opacity: 0, duration: .5 });
+    }
+  });
+  document.getElementById('mail').addEventListener('submit', e => {
+    e.preventDefault(); const f = new FormData(e.target);
+    const body = `Name: ${f.get('n')}\nCompany: ${f.get('c')}\nService: ${f.get('s')}\n\n${f.get('m')}`;
+    location.href = 'mailto:info@ikernafrica.com?subject=' + encodeURIComponent('Enquiry: ' + f.get('s')) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  if (!window.gsap) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+    // the three arrows draw upward one after another, then their heads appear
+    ['#a1', '#a2', '#a3'].forEach((s, i) => { const p = document.querySelector(s), L = p.getTotalLength();
+      gsap.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: 1.1, delay: .15 + i * .22, ease: "power2.inOut" }); });
+    gsap.from(['#h1', '#h2', '#h3'], { opacity: 0, x: -10, duration: .3, stagger: .22, delay: 1.2 });
+    gsap.from(".hero h1, .hero p, .hero .ctas, .facts", { y: 22, opacity: 0, duration: .7, stagger: .12, ease: "power3.out" });
+    gsap.from(".q", { y: 18, opacity: 0, duration: .45, stagger: .07, scrollTrigger: { trigger: "#qs", start: "top 80%", once: true } });
+    gsap.from(".arrow", { yPercent: 40, opacity: 0, duration: .8, stagger: .15, ease: "power3.out", scrollTrigger: { trigger: ".arrows", start: "top 80%", once: true } });
+    gsap.from(".svc .item", { y: 20, opacity: 0, duration: .5, stagger: .07, scrollTrigger: { trigger: ".svc .list", start: "top 80%", once: true } });
+  });
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/ikern-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
