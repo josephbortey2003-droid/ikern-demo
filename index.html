@@ -106,6 +106,39 @@ form.mail .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 footer { background: var(--ink); color: #aeb3ba; padding: 32px 0; font-size: 14.5px; }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 
+
+/* BG TEXTURES (no plain backgrounds): graph paper + ghost growth chart (hero), ledger paper with red margin (check),
+   up-arrow field (values), columnar analysis pad + AUDITED stamp (services), stepped arrows + giant mark (contact). */
+.hero, .check, .values, .svc, .contact { position: relative; overflow: hidden; }
+.hero > .wrap, .check > .wrap, .values > .wrap, .svc > .wrap, .contact > .wrap { position: relative; z-index: 1; }
+.hero { background-color: var(--paper);
+  background-image: linear-gradient(rgba(12,84,48,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(12,84,48,.09) 1px, transparent 1px),
+    linear-gradient(rgba(12,84,48,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(12,84,48,.045) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px; }
+.hero::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 45%, transparent 30%, var(--paper) 85%); pointer-events: none; }
+.ghost-chart { position: absolute; right: -2%; bottom: 0; width: 62%; height: 80%; z-index: 0; opacity: .5; pointer-events: none; }
+.check { background-color: #fdfcf8;
+  background-image: linear-gradient(90deg, transparent 54px, rgba(214,31,42,.35) 54px 56px, transparent 56px 60px, rgba(214,31,42,.35) 60px 62px, transparent 62px),
+    repeating-linear-gradient(transparent 0 33px, rgba(70,120,190,.16) 33px 34px); }
+.values { background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 14 L38 26 H32 V40 H24 V26 H18 Z' fill='%230c5430' fill-opacity='.06'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 14 L38 26 H32 V40 H24 V26 H18 Z' fill='%23d61f2a' fill-opacity='.05'/%3E%3C/svg%3E");
+  background-size: 56px 56px, 56px 56px; background-position: 0 0, 28px 28px; }
+.svc { background-color: var(--paper);
+  background-image: linear-gradient(90deg, transparent calc(100% - 3px), rgba(12,84,48,.10) calc(100% - 3px)),
+    repeating-linear-gradient(transparent 0 27px, rgba(12,84,48,.07) 27px 28px);
+  background-size: 160px 100%, 100% 28px; }
+.stamp { position: absolute; right: 6%; top: 70px; z-index: 0; transform: rotate(-12deg); color: rgba(214,31,42,.5); border: 4px double rgba(214,31,42,.5);
+  border-radius: 10px; padding: 10px 22px; font: 700 34px/1 var(--sans); letter-spacing: .18em; pointer-events: none;
+  -webkit-mask: repeating-linear-gradient(35deg, #000 0 6px, rgba(0,0,0,.55) 6px 8px); mask: repeating-linear-gradient(35deg, #000 0 6px, rgba(0,0,0,.55) 6px 8px); }
+.stamp small { display: block; font-size: 12px; letter-spacing: .3em; margin-top: 6px; text-align: center; }
+.contact { background-color: var(--green);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M0 110 H30 V80 H60 V50 H90 V20 H120' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='3'/%3E%3C/svg%3E"); background-size: 120px 120px; }
+.giant { position: absolute; right: -60px; bottom: -80px; width: 520px; z-index: 0; opacity: .12; pointer-events: none; }
+.giant path { fill: none; stroke: #fff; stroke-width: 20; }
+.giant polygon { fill: #fff; }
+@media (max-width: 860px) { .ghost-chart { width: 100%; height: 45%; opacity: .35; } .stamp { right: 4%; top: 30px; font-size: 22px; } .giant { width: 320px; } }
+
 @media (max-width: 860px) {
   header.top nav { display: none; }
   .hero { padding: 40px 0 30px; }
@@ -129,7 +162,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   <a class="pill" href="#contact">Get free advice</a>
 </div></header>
 
-<section class="hero" id="top"><div class="wrap">
+<section class="hero" id="top"><svg class="ghost-chart" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true"><g fill="#0c5430" fill-opacity=".10"><rect x="30" y="230" width="26" height="40"/><rect x="78" y="208" width="26" height="62"/><rect x="126" y="215" width="26" height="55"/><rect x="174" y="180" width="26" height="90"/><rect x="222" y="186" width="26" height="84"/><rect x="270" y="150" width="26" height="120"/><rect x="318" y="120" width="26" height="150"/><rect x="366" y="130" width="26" height="140"/><rect x="414" y="80" width="26" height="190"/><rect x="462" y="40" width="26" height="230"/><rect x="510" y="10" width="26" height="260"/></g><polyline points="43,222 91,200 139,207 187,172 235,178 283,142 331,112 379,122 427,72 475,32 523,2" fill="none" stroke="#d61f2a" stroke-opacity=".35" stroke-width="3"/></svg><div class="wrap">
   <svg class="mark" viewBox="0 0 300 300" aria-label="IKERN rising arrows">
     <path id="a1" d="M40 270 L40 180 L150 70 L190 70" stroke="#0c5430"/>
     <path id="a2" d="M80 270 L80 200 L170 110 L210 110" stroke="#e42424"/>
@@ -172,7 +205,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   </div>
 </div></section>
 
-<section class="svc" id="services"><div class="wrap">
+<section class="svc" id="services"><div class="stamp" aria-hidden="true">AUDITED ✓<small>IKERN · ACCRA</small></div><div class="wrap">
   <div class="kick">What we do</div>
   <h2>Services</h2>
   <div class="list">
@@ -185,7 +218,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   </div>
 </div></section>
 
-<section class="contact" id="contact"><div class="wrap grid">
+<section class="contact" id="contact"><svg class="giant" viewBox="0 0 300 300" aria-hidden="true"><path d="M40 270 L40 180 L150 70 L190 70"/><path d="M80 270 L80 200 L170 110 L210 110"/><path d="M120 270 L120 220 L190 150 L230 150"/><polygon points="186,46 222,70 186,94"/><polygon points="206,86 242,110 206,134"/><polygon points="226,126 262,150 226,174"/></svg><div class="wrap grid">
   <div class="portrait"><img src="img/lead.png" alt="IKERN team"></div>
   <div>
     <div class="kick">Get a free advice</div>
