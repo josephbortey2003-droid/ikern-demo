@@ -146,12 +146,12 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   background: repeating-linear-gradient(90deg, var(--ink) 0 1.5px, transparent 1.5px 40px); }
 .bar { position: absolute; bottom: 2px; width: 26%; transform-origin: 50% 100%;
   clip-path: polygon(0 52px, 50% 0, 100% 52px, 78% 52px, 78% 100%, 22% 100%, 22% 52px); }
-.bar i { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font: italic 400 22px var(--serif); color: rgba(255,255,255,.9); }
+.bar i { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font: italic 400 22px var(--serif); color: rgba(255,255,255,.9); }
 .b1 { left: 0; height: 52%; background: linear-gradient(180deg, #13703f, var(--green)); }
 .b2 { left: 24%; height: 72%; background: linear-gradient(180deg, #f0403f, var(--red)); }
 .b3 { left: 48%; height: 92%; background: linear-gradient(180deg, #a3362a, var(--maroon)); }
 .person { position: absolute; right: -2%; bottom: 2px; height: 74%; max-width: 64%; object-fit: contain; object-position: bottom;
-  filter: drop-shadow(0 24px 30px rgba(11,13,16,.28)); }
+  -webkit-mask-image: linear-gradient(to left, transparent 0, #000 16%); mask-image: linear-gradient(to left, transparent 0, #000 16%); }
 .fc { position: absolute; display: flex; gap: 12px; align-items: center; background: rgba(255,255,255,.92); backdrop-filter: blur(6px);
   border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; box-shadow: 0 18px 34px -18px rgba(11,13,16,.4); }
 .fc strong { display: block; font: 600 15px var(--sans); }
